@@ -114,6 +114,18 @@
    "permalink": "https://www.instagram.com/reel/DfXiCnYjdUD/",
    "mediaId": "18605021350065568",
    "status": "published automatically"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "midday",
+   "format": "paragraph",
+   "mood": "healing",
+   "music": "film_tender",
+   "hook": "To the strong friend:",
+   "file": "reels/2026-12-18_midday_strong-friend.mp4",
+   "spec": "specs/2026-12-18_midday.json",
+   "status": "NOT published: vidiq_instagram_publish_reel no longer exists; vidIQ draft created (postId 85871f8e-26d6-438c-b930-4a0d19867378, revision e52e4b26), and the new vidiq_social_post_publish needs the owner's approval of the draft",
+   "permalink": null
   }
  ],
  "approval_required": false,
