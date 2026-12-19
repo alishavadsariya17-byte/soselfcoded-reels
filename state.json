@@ -126,6 +126,19 @@
    "spec": "specs/2026-12-18_midday.json",
    "status": "NOT published: vidiq_instagram_publish_reel no longer exists; vidIQ draft created (postId 85871f8e-26d6-438c-b930-4a0d19867378, revision e52e4b26), and the new vidiq_social_post_publish needs the owner's approval of the draft",
    "permalink": null
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "evening",
+   "format": "heading",
+   "mood": "empowering",
+   "music": "film_bold",
+   "hook": "Soft reminder",
+   "line": "You can be a kind person and still say no without a reason.",
+   "file": "reels/2026-12-18_evening_soft-reminder-no.mp4",
+   "spec": "specs/2026-12-18_evening.json",
+   "status": "NOT published: vidIQ now only publishes a draft after the owner approves it; draft created (postId 49ce87f6-b8d3-4d74-b121-5e71a44b46f4, revision bff9533e, uploadId 4b216410-3f88-4ebc-8916-ffdd035df47a). Midday draft 85871f8e still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
