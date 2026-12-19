@@ -139,6 +139,18 @@
    "spec": "specs/2026-12-18_evening.json",
    "status": "NOT published: vidIQ now only publishes a draft after the owner approves it; draft created (postId 49ce87f6-b8d3-4d74-b121-5e71a44b46f4, revision bff9533e, uploadId 4b216410-3f88-4ebc-8916-ffdd035df47a). Midday draft 85871f8e still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "midday",
+   "format": "dark-serif",
+   "mood": "discipline",
+   "music": "film_dark",
+   "hook": "Nobody saw the mornings you didn't feel like it.",
+   "file": "reels/2026-12-19_midday_you-went-anyway.mp4",
+   "spec": "specs/2026-12-19_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 772d290d-9358-4101-ad10-f41329efa955, revision e7173ae5, uploadId 7fffc0fe-9f65-4d04-a971-7d595ecd493d). Earlier drafts 85871f8e and 49ce87f6 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
