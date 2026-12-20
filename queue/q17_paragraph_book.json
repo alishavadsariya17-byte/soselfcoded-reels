@@ -1,0 +1,50 @@
+{
+ "slug": "you-teach-people",
+ "format": "paragraph",
+ "bg": "paper",
+ "paper": [
+  228,
+  220,
+  208
+ ],
+ "mottle": 0.25,
+ "specks": 0.0,
+ "fiber": 0.4,
+ "x": 120,
+ "width": 840,
+ "duration": 8.5,
+ "blocks": [
+  {
+   "text": "I read this at 2am and had to put the book down: every time you say yes when you mean no, you teach people the price of your time. Raise the price.",
+   "font": "tinos",
+   "size": 52,
+   "color": [
+    44,
+    42,
+    40
+   ],
+   "lh": 1.32,
+   "t": 0.3,
+   "fade": 1.2
+  },
+  {
+   "text": "”",
+   "font": "garamond",
+   "size": 150,
+   "align": "center",
+   "color": [
+    34,
+    32,
+    30
+   ],
+   "gap": 180,
+   "t": 1.5
+  }
+ ],
+ "music": {
+  "mood": "bold",
+  "key": 0,
+  "seed": 85
+ },
+ "caption": "Your time has a price. Raise it. 🖤\nWhat's one yes you're turning into a no this week? 👇\nSend this to the friend who can't say no.\n\n#boundaries #selfrespect #peoplepleaser #booklessons #selfworth #soselfcoded"
+}

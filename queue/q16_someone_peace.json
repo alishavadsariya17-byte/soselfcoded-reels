@@ -1,0 +1,46 @@
+{
+ "slug": "peace-is-the-flex",
+ "format": "someone",
+ "bg": "paper",
+ "paper": [
+  236,
+  232,
+  226
+ ],
+ "mottle": 0.3,
+ "specks": 0.05,
+ "fiber": 1.6,
+ "x": 95,
+ "width": 880,
+ "y_offset": 120,
+ "duration": 8,
+ "blocks": [
+  {
+   "text": "Someone once said",
+   "font": "garamond",
+   "size": 56,
+   "t": 0.3
+  },
+  {
+   "text": "“The quietest glow up is when the things that used to ruin your whole week now just make you sigh.”",
+   "font": "garamond",
+   "size": 56,
+   "lh": 1.55,
+   "gap": 75,
+   "t": 1.1
+  },
+  {
+   "text": "and I felt that.",
+   "font": "garamond",
+   "size": 56,
+   "gap": 75,
+   "t": 3.4
+  }
+ ],
+ "music": {
+  "mood": "uplifting",
+  "key": 1,
+  "seed": 74
+ },
+ "caption": "Peace is the real flex. 🖤\nWhat used to wreck you that doesn't anymore? 👇\nSave this as proof of how far you've come.\n\n#glowup #healing #innerpeace #growth #quotes #soselfcoded"
+}

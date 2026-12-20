@@ -151,6 +151,19 @@
    "spec": "specs/2026-12-19_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 772d290d-9358-4101-ad10-f41329efa955, revision e7173ae5, uploadId 7fffc0fe-9f65-4d04-a971-7d595ecd493d). Earlier drafts 85871f8e and 49ce87f6 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "evening",
+   "format": "highlight",
+   "mood": "sassy",
+   "music": "rnb_soul",
+   "hook": "Lately I've been learning this,",
+   "line": "Stop replying in two minutes to people who take two days to remember you exist.",
+   "file": "reels/2026-12-19_evening_reply-in-two-days.mp4",
+   "spec": "specs/2026-12-19_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId ef4d8426-d7b3-4c4c-b1da-476aac38c415, revision ebb34245, uploadId f02ead7b-4d96-455f-94ba-2a4550bd178b). Earlier drafts 85871f8e, 49ce87f6, 772d290d still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,

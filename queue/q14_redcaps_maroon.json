@@ -1,0 +1,48 @@
+{
+ "slug": "not-too-much",
+ "format": "redcaps",
+ "bg": "paper",
+ "paper": [
+  240,
+  234,
+  226
+ ],
+ "mottle": 0.3,
+ "specks": 0.9,
+ "speck_color": [
+  110,
+  40,
+  40
+ ],
+ "align": "center",
+ "x": 0,
+ "width": 520,
+ "y_offset": 40,
+ "duration": 7,
+ "blocks": [
+  {
+   "text": "you were never too much. they were just never enough room",
+   "font": "indie",
+   "size": 62,
+   "upper": true,
+   "color": [
+    110,
+    22,
+    34
+   ],
+   "lh": 1.32,
+   "rotate": -5,
+   "t": 0.3,
+   "style": "write",
+   "cps": 20,
+   "heart": true,
+   "space": 1.4
+  }
+ ],
+ "music": {
+  "mood": "empowering",
+  "key": -1,
+  "seed": 52
+ },
+ "caption": "Stop apologising for being a lot. 🖤\nWho made you feel like too much? Not anymore 👇\nSend this to the girl who keeps toning herself down.\n\n#selfworth #toomuch #knowyourworth #handwrittenquotes #womenempowerment #soselfcoded"
+}

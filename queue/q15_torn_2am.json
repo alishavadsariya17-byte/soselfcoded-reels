@@ -1,0 +1,34 @@
+{
+ "slug": "phone-face-down",
+ "format": "torn",
+ "bg": "torn",
+ "x": 240,
+ "width": 540,
+ "y_offset": -20,
+ "duration": 7.5,
+ "seed": 27,
+ "blocks": [
+  {
+   "text": "2am rule: if you have to check whether they're online, you already know.",
+   "font": "reenie",
+   "size": 104,
+   "color": [
+    30,
+    48,
+    168
+   ],
+   "lh": 1.12,
+   "t": 0.4,
+   "style": "write",
+   "cps": 16,
+   "underline_last": true,
+   "space": 1.5
+  }
+ ],
+ "music": {
+  "mood": "2am",
+  "key": -2,
+  "seed": 63
+ },
+ "caption": "Put the phone face down tonight. 🖤\nBe honest, how many times did you check today? 👇\nSave this for the next 2am spiral.\n\n#2amthoughts #lettinggo #healing #overthinking #movingon #soselfcoded"
+}
