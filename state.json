@@ -164,6 +164,19 @@
    "spec": "specs/2026-12-19_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId ef4d8426-d7b3-4c4c-b1da-476aac38c415, revision ebb34245, uploadId f02ead7b-4d96-455f-94ba-2a4550bd178b). Earlier drafts 85871f8e, 49ce87f6, 772d290d still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "midday",
+   "format": "coffee",
+   "mood": "funny",
+   "music": "lofi",
+   "hook": "my 2027 plan:",
+   "line": "drink the coffee while it's still hot, answer emails later, and stop apologising for taking up space.",
+   "file": "reels/2026-12-20_midday_main-character-coffee.mp4",
+   "spec": "specs/2026-12-20_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 7bdbbfb3-0e20-4339-8209-772d13d52b19, revision 30c268dc, uploadId 6fb8b913-d871-42f5-985e-50dba3321772). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
