@@ -177,6 +177,19 @@
    "spec": "specs/2026-12-20_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 7bdbbfb3-0e20-4339-8209-772d13d52b19, revision 30c268dc, uploadId 6fb8b913-d871-42f5-985e-50dba3321772). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "evening",
+   "format": "minimal",
+   "mood": "uplifting",
+   "music": "film_score",
+   "hook": "a lesson that changed everything:",
+   "line": "you don't need everyone to understand the version of you that's healing",
+   "file": "reels/2026-12-20_evening_choose-you-quietly.mp4",
+   "spec": "specs/2026-12-20_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 75aabbb8-64b6-4e77-939b-973a0f2c7366, revision 88bd933b, uploadId 43bcf876-353e-4625-9f99-a38fcb20dd49). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
