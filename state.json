@@ -190,6 +190,19 @@
    "spec": "specs/2026-12-20_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 75aabbb8-64b6-4e77-939b-973a0f2c7366, revision 88bd933b, uploadId 43bcf876-353e-4625-9f99-a38fcb20dd49). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "midday",
+   "format": "gaegu",
+   "mood": "self-love",
+   "music": "film_tender",
+   "hook": "a quiet confession:",
+   "line": "i'm proud of myself for things nobody claps for. getting up. drinking water. not texting him back. it counts.",
+   "file": "reels/2026-12-21_midday_proud-of-small-things.mp4",
+   "spec": "specs/2026-12-21_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 508d724b-1c80-4363-b1a3-cbec18e56ed2, revision d45ceb1f, uploadId 604cf8ed-a6eb-4b31-954a-0221e83568db). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
