@@ -203,6 +203,19 @@
    "spec": "specs/2026-12-21_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 508d724b-1c80-4363-b1a3-cbec18e56ed2, revision d45ceb1f, uploadId 604cf8ed-a6eb-4b31-954a-0221e83568db). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "evening",
+   "format": "redcaps",
+   "mood": "empowering",
+   "music": "film_bold",
+   "hook": "you were never too much.",
+   "line": "you were never too much. they just never made enough room for you",
+   "file": "reels/2026-12-21_evening_never-too-much.mp4",
+   "spec": "specs/2026-12-21_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 0a8411b1-91ef-446d-a9c0-ed937747226e, revision f58d8db0, uploadId b89e4114-6a3e-4ef7-90d5-bef9ffb91af9). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
