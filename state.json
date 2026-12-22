@@ -216,6 +216,19 @@
    "spec": "specs/2026-12-21_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 0a8411b1-91ef-446d-a9c0-ed937747226e, revision f58d8db0, uploadId b89e4114-6a3e-4ef7-90d5-bef9ffb91af9). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "midday",
+   "format": "someone",
+   "mood": "uplifting",
+   "music": "film_score",
+   "hook": "Someone once said",
+   "line": "The quietest glow up is when the things that used to ruin your whole week now just make you sigh.",
+   "file": "reels/2026-12-22_midday_peace-is-the-flex.mp4",
+   "spec": "specs/2026-12-22_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId c6f02707-4068-484b-9934-cbf12b2928c3, revision ef650e63, uploadId 087d706d-3e56-455e-8b40-92f82d4bdec2). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
