@@ -1,0 +1,46 @@
+{
+ "slug": "outgrow-wish-well",
+ "format": "dark-serif",
+ "bg": "solid",
+ "paper": [
+  34,
+  18,
+  22
+ ],
+ "x": 120,
+ "width": 840,
+ "y_offset": 40,
+ "duration": 8,
+ "blocks": [
+  {
+   "text": "You're allowed to outgrow people you swore you'd never lose.",
+   "font": "garamond",
+   "size": 64,
+   "color": [
+    238,
+    228,
+    222
+   ],
+   "lh": 1.3,
+   "t": 0.3
+  },
+  {
+   "text": "and still wish them well.",
+   "font": "garamond_i",
+   "size": 64,
+   "color": [
+    220,
+    160,
+    160
+   ],
+   "gap": 60,
+   "t": 2.0
+  }
+ ],
+ "music": {
+  "mood": "letting-go",
+  "key": -3,
+  "seed": 48
+ },
+ "caption": "Outgrowing isn't hating. 🖤\nTag someone you grew apart from but still root for 👇\nSave this for when the guilt shows up.\n\n#lettinggo #friendships #outgrowing #healing #quotes #soselfcoded"
+}

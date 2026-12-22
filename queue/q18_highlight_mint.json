@@ -1,0 +1,45 @@
+{
+ "slug": "tuesday-promise",
+ "format": "highlight",
+ "bg": "paper",
+ "paper": [
+  232,
+  228,
+  218
+ ],
+ "mottle": 0.7,
+ "specks": 0.08,
+ "x": 110,
+ "width": 860,
+ "duration": 8,
+ "highlight_color": [
+  178,
+  228,
+  200
+ ],
+ "blocks": [
+  {
+   "text": "read this before your day starts:",
+   "font": "garamond",
+   "size": 56,
+   "t": 0.3
+  },
+  {
+   "text": "\"You don't need a new year. You need one small promise you keep on a random Tuesday when nobody is watching.\"",
+   "font": "garamond",
+   "size": 58,
+   "lh": 1.42,
+   "gap": 70,
+   "t": 0.9,
+   "style": "highlight",
+   "t_hl": 1.5,
+   "sweep": 1.7
+  }
+ ],
+ "music": {
+  "mood": "uplifting",
+  "key": 2,
+  "seed": 91
+ },
+ "caption": "Small promises, kept quietly. 🖤 (a lesson from Atomic Habits)\nWhat's your one small promise for this week? 👇\nSave this for the day you want to quit.\n\n#atomichabits #discipline #newyear #selfgrowth #booklessons #soselfcoded"
+}

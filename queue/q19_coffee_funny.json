@@ -1,0 +1,46 @@
+{
+ "slug": "healing-era-chat",
+ "format": "coffee",
+ "bg": "coffee",
+ "x": 0,
+ "width": 640,
+ "align": "center",
+ "y_offset": -110,
+ "duration": 7.5,
+ "zoom": [
+  1.0,
+  1.05
+ ],
+ "blocks": [
+  {
+   "text": "a funny truth:",
+   "font": "sserif",
+   "size": 52,
+   "color": [
+    238,
+    232,
+    224
+   ],
+   "t": 0.3
+  },
+  {
+   "text": "\"me: i'm healing and protecting my peace. also me: rereading a 2023 chat at 1am like it's a novel.\"",
+   "font": "sserif",
+   "size": 50,
+   "color": [
+    238,
+    232,
+    224
+   ],
+   "lh": 1.25,
+   "gap": 60,
+   "t": 1.2
+  }
+ ],
+ "music": {
+  "mood": "funny",
+  "key": 0,
+  "seed": 33
+ },
+ "caption": "Healing is not linear and neither is my scrolling. 🖤\nBe honest, which old chat do you still reread? 👇\nSend this to your friend who does the same.\n\n#healingera #relatable #overthinking #funnyquotes #girltalk #soselfcoded"
+}

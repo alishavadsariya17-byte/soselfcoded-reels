@@ -1,0 +1,37 @@
+{
+ "slug": "stop-decoding",
+ "format": "heading",
+ "bg": "paper",
+ "paper": [
+  238,
+  226,
+  214
+ ],
+ "mottle": 0.6,
+ "specks": 0.05,
+ "x": 110,
+ "width": 860,
+ "y_offset": 160,
+ "duration": 7,
+ "blocks": [
+  {
+   "text": "Note to self",
+   "font": "garamond",
+   "size": 96,
+   "t": 0.3
+  },
+  {
+   "text": "People who want you in their life make it obvious. Stop decoding mixed signals like it's your job.",
+   "font": "garamond",
+   "size": 50,
+   "gap": 40,
+   "t": 1.2
+  }
+ ],
+ "music": {
+  "mood": "sassy",
+  "key": 2,
+  "seed": 57
+ },
+ "caption": "Clarity is the bare minimum. 🖤\nWhat's the most confusing text you've ever had to decode? 👇\nSend this to the friend who needs to hear it.\n\n#mixedsignals #knowyourworth #datingadvice #selfrespect #softlife #soselfcoded"
+}
