@@ -229,6 +229,19 @@
    "spec": "specs/2026-12-22_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId c6f02707-4068-484b-9934-cbf12b2928c3, revision ef650e63, uploadId 087d706d-3e56-455e-8b40-92f82d4bdec2). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "evening",
+   "format": "torn",
+   "mood": "2am",
+   "music": "night_rain",
+   "hook": "midnight rule:",
+   "line": "midnight rule: if you have to check whether they're online, you already know.",
+   "file": "reels/2026-12-22_evening_phone-face-down.mp4",
+   "spec": "specs/2026-12-22_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 5a445310-dfe3-4f1d-832e-29f2555b2ade, revision c5b976fa, uploadId 38da9440-815d-4566-b014-fc4a73385da5). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
