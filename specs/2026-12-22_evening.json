@@ -4,14 +4,14 @@
  "bg": "torn",
  "x": 240,
  "width": 540,
- "y_offset": -20,
+ "y_offset": 10,
  "duration": 7.5,
  "seed": 27,
  "blocks": [
   {
-   "text": "2am rule: if you have to check whether they're online, you already know.",
+   "text": "midnight rule: if you have to check whether they're online, you already know.",
    "font": "reenie",
-   "size": 104,
+   "size": 92,
    "color": [
     30,
     48,
@@ -30,5 +30,5 @@
   "key": -2,
   "seed": 63
  },
- "caption": "Put the phone face down tonight. 🖤\nBe honest, how many times did you check today? 👇\nSave this for the next 2am spiral.\n\n#2amthoughts #lettinggo #healing #overthinking #movingon #soselfcoded"
+ "caption": "Put the phone face down tonight. 🖤\nBe honest, how many times did you check today? 👇\nSave this for the next midnight spiral.\n\n#2amthoughts #lettinggo #healing #overthinking #movingon #soselfcoded"
 }
