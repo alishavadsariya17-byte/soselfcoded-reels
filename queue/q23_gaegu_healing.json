@@ -1,0 +1,60 @@
+{
+ "bg": "paper",
+ "paper": [
+  240,
+  226,
+  222
+ ],
+ "mottle": 0.3,
+ "specks": 0.0,
+ "fiber": 0.5,
+ "x": 160,
+ "width": 800,
+ "duration": 8.5,
+ "blocks": [
+  {
+   "text": "Lately",
+   "font": "gaegu",
+   "size": 64,
+   "color": [
+    40,
+    36,
+    34
+   ],
+   "t": 0.3
+  },
+  {
+   "text": "i stopped checking if he watched my story. that's how i knew i was healing.",
+   "font": "gaegu",
+   "size": 64,
+   "color": [
+    40,
+    36,
+    34
+   ],
+   "lh": 1.35,
+   "gap": 70,
+   "t": 1.2
+  },
+  {
+   "text": "quietly. finally.",
+   "font": "gaegu",
+   "size": 64,
+   "color": [
+    40,
+    36,
+    34
+   ],
+   "gap": 70,
+   "t": 3.4
+  }
+ ],
+ "music": {
+  "mood": "heartbreak",
+  "key": -2,
+  "seed": 72
+ },
+ "caption": "Healing is quieter than you think. 🖤\nWhat was your sign that you were finally over it? 👇\nSave this for the night you almost check again.\n\n#healingjourney #lettinggo #movingon #heartbreak #selfworth #soselfcoded",
+ "slug": "stopped-waiting",
+ "format": "gaegu"
+}

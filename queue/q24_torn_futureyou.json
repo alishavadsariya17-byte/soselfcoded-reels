@@ -1,0 +1,33 @@
+{
+ "bg": "torn",
+ "x": 250,
+ "width": 520,
+ "y_offset": -20,
+ "duration": 7.5,
+ "blocks": [
+  {
+   "text": "future you is begging you to start today.",
+   "font": "reenie",
+   "size": 120,
+   "color": [
+    30,
+    48,
+    168
+   ],
+   "lh": 1.12,
+   "t": 0.4,
+   "style": "write",
+   "cps": 14,
+   "underline_last": true,
+   "space": 1.5
+  }
+ ],
+ "music": {
+  "mood": "discipline",
+  "key": 1,
+  "seed": 19
+ },
+ "caption": "Start before you feel ready. 🖤\nWhat are you starting this week? Drop it below 👇\nSave this for the morning you want to hit snooze.\n\n#discipline #selfgrowth #motivation #handwrittenquotes #glowup #soselfcoded",
+ "slug": "future-you",
+ "format": "torn"
+}

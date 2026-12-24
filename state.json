@@ -255,6 +255,19 @@
    "spec": "specs/2026-12-23_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 460949e6-f614-4e63-b791-d99a4a23764a, revision 57812869, uploadId 9acc6298-35f5-43a8-bc07-1e552fa1400e). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "evening",
+   "format": "paragraph",
+   "mood": "bold",
+   "music": "film_bold",
+   "hook": "I read this at 2am and had to put the book down:",
+   "line": "every time you say yes when you mean no, you teach people the price of your time. Raise the price.",
+   "file": "reels/2026-12-23_evening_you-teach-people.mp4",
+   "spec": "specs/2026-12-23_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 74b8466b-7c26-4195-b412-38c8c65df5dd, revision 0f04fe65, uploadId 6b385e42-5ab6-463f-b51b-e0559ac41abb). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310, 460949e6 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,

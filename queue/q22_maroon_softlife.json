@@ -1,0 +1,50 @@
+{
+ "bg": "solid",
+ "paper": [
+  62,
+  38,
+  30
+ ],
+ "x": 110,
+ "width": 440,
+ "duration": 7,
+ "blocks": [
+  {
+   "text": "a funny truth: i'm not ignoring you. i'm just in my soft life era and my phone lives in another room now.",
+   "font": "indie",
+   "size": 54,
+   "upper": true,
+   "color": [
+    244,
+    236,
+    228
+   ],
+   "lh": 1.32,
+   "t": 0.3,
+   "style": "write",
+   "cps": 20,
+   "space": 1.3
+  },
+  {
+   "text": "so.self.coded",
+   "font": "corm_i",
+   "size": 40,
+   "align": "center",
+   "color": [
+    214,
+    150,
+    90
+   ],
+   "gap": 620,
+   "t": 1.0
+  }
+ ],
+ "music": {
+  "mood": "sassy",
+  "key": -1,
+  "seed": 61
+ },
+ "caption": "The phone lives in another room now. 🖤📵\nWhat's your soft life non-negotiable? 👇\nSend this to the friend who never answers (with love).\n\n#softlife #funnyquotes #relatable #protectyourpeace #selfcare #soselfcoded",
+ "slug": "unread-on-purpose",
+ "format": "maroon"
+}
