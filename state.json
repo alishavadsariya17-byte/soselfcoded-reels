@@ -268,6 +268,19 @@
    "spec": "specs/2026-12-23_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 74b8466b-7c26-4195-b412-38c8c65df5dd, revision 0f04fe65, uploadId 6b385e42-5ab6-463f-b51b-e0559ac41abb). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310, 460949e6 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "midday",
+   "format": "coffee",
+   "mood": "funny",
+   "music": "playful",
+   "hook": "a funny truth:",
+   "line": "me: i'm healing and protecting my peace. also me: rereading a 2023 chat at 1am like it's a novel.",
+   "file": "reels/2026-12-24_midday_healing-era-chat.mp4",
+   "spec": "specs/2026-12-24_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId fa620c05-abe1-4631-8d5e-c298bc6d9336, revision 9ce8e96f, uploadId 12904110-ec64-4cfa-b95c-62bbd6779951). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310, 460949e6, 74b8466b still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
