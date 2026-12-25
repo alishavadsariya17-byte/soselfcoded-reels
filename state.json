@@ -294,6 +294,19 @@
    "spec": "specs/2026-12-24_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 555677f3-42ab-40e7-8d44-b55ea63cd278, revision 038b8c37, uploadId ff7a0fad-b413-4054-96c8-b5f4486f3d21). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310, 460949e6, 74b8466b, fa620c05 still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "midday",
+   "format": "heading",
+   "mood": "sassy",
+   "music": "rnb_soul (sassy)",
+   "hook": "Note to self",
+   "line": "People who want you in their life make it obvious. Stop decoding mixed signals like it's your job.",
+   "file": "reels/2026-12-25_midday_stop-decoding.mp4",
+   "spec": "specs/2026-12-25_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId d195b7ad-7776-489b-837c-77b9ee61af14, revision 9f195856, uploadId 5903f3c5-2b89-4574-8292-0cb76806d935). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310, 460949e6, 74b8466b, fa620c05, 555677f3 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
