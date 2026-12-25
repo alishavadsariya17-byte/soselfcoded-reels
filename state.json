@@ -281,6 +281,19 @@
    "spec": "specs/2026-12-24_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId fa620c05-abe1-4631-8d5e-c298bc6d9336, revision 9ce8e96f, uploadId 12904110-ec64-4cfa-b95c-62bbd6779951). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310, 460949e6, 74b8466b still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "evening",
+   "format": "dark-serif",
+   "mood": "letting-go",
+   "music": "heartbreak (letting-go)",
+   "hook": "You're allowed to outgrow people you swore you'd never lose.",
+   "line": "You're allowed to outgrow people you swore you'd never lose. and still wish them well.",
+   "file": "reels/2026-12-24_evening_outgrow-wish-well.mp4",
+   "spec": "specs/2026-12-24_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 555677f3-42ab-40e7-8d44-b55ea63cd278, revision 038b8c37, uploadId ff7a0fad-b413-4054-96c8-b5f4486f3d21). Earlier drafts 85871f8e, 49ce87f6, 772d290d, ef4d8426, 7bdbbfb3, 75aabbb8, 508d724b, 0a8411b1, c6f02707, 5a445310, 460949e6, 74b8466b, fa620c05 still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
