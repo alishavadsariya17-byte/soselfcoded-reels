@@ -320,6 +320,19 @@
    "spec": "specs/2026-12-25_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId c698922c-8765-4674-8401-820f286cfdbf, revision fa946286, uploadId 0709b68b-1330-483a-b432-8acce2a521c3). Earlier drafts incl. 555677f3, d195b7ad still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "midday",
+   "format": "maroon",
+   "mood": "sassy",
+   "music": "rnb_soul (sassy)",
+   "hook": "a funny truth:",
+   "line": "a funny truth: i'm not ignoring you. i'm just in my soft life era and my phone lives in another room now.",
+   "file": "reels/2026-12-26_midday_unread-on-purpose.mp4",
+   "spec": "specs/2026-12-26_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 2bf68591-915d-4943-aa4a-6f5479e9a0d1, revision 98436c22, uploadId d639904b-992a-4871-9017-eb597ec6eda6). Earlier drafts incl. c698922c, d195b7ad still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
