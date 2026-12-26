@@ -1,0 +1,48 @@
+{
+ "slug": "choose-yourself-loudly",
+ "format": "redcaps",
+ "bg": "paper",
+ "paper": [
+  242,
+  236,
+  228
+ ],
+ "mottle": 0.3,
+ "specks": 0.9,
+ "speck_color": [
+  110,
+  40,
+  40
+ ],
+ "align": "center",
+ "x": 0,
+ "width": 540,
+ "y_offset": 40,
+ "duration": 7,
+ "blocks": [
+  {
+   "text": "you can't keep picking them over yourself and wonder why you feel so far away from you",
+   "font": "indie",
+   "size": 60,
+   "upper": true,
+   "color": [
+    110,
+    22,
+    34
+   ],
+   "lh": 1.32,
+   "rotate": -4,
+   "t": 0.3,
+   "style": "write",
+   "cps": 22,
+   "heart": true,
+   "space": 1.4
+  }
+ ],
+ "music": {
+  "mood": "bold",
+  "key": 1,
+  "seed": 83
+ },
+ "caption": "Pick yourself this time. 🖤\nWhen was the last time you chose you first? 👇\nSend this to the girl who always puts herself last.\n\n#selfworth #chooseyourself #selflove #handwrittenquotes #boundaries #soselfcoded"
+}

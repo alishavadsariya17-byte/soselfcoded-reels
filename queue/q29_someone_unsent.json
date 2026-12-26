@@ -1,0 +1,46 @@
+{
+ "slug": "unsent-drafts",
+ "format": "someone",
+ "bg": "paper",
+ "paper": [
+  230,
+  226,
+  220
+ ],
+ "mottle": 0.3,
+ "specks": 0.05,
+ "fiber": 1.6,
+ "x": 95,
+ "width": 880,
+ "y_offset": 120,
+ "duration": 8,
+ "blocks": [
+  {
+   "text": "Someone once said",
+   "font": "garamond",
+   "size": 56,
+   "t": 0.3
+  },
+  {
+   "text": "“Your notes app is full of messages you never sent. That's not weakness. That's you choosing your peace over their reply.”",
+   "font": "garamond",
+   "size": 56,
+   "lh": 1.55,
+   "gap": 75,
+   "t": 1.1
+  },
+  {
+   "text": "and I felt that.",
+   "font": "garamond",
+   "size": 56,
+   "gap": 75,
+   "t": 3.6
+  }
+ ],
+ "music": {
+  "mood": "2am",
+  "key": -2,
+  "seed": 64
+ },
+ "caption": "The unsent ones still count. 🖤\nHow many unsent messages are in your notes app? 👇\nSave this for the night you almost hit send.\n\n#unsentmessages #healing #lettinggo #protectyourpeace #2amthoughts #soselfcoded"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "group-chat-ceo",
+ "format": "coffee",
+ "bg": "coffee",
+ "x": 0,
+ "width": 640,
+ "align": "center",
+ "y_offset": -110,
+ "duration": 7.5,
+ "zoom": [
+  1.0,
+  1.05
+ ],
+ "blocks": [
+  {
+   "text": "a quiet confession:",
+   "font": "sserif",
+   "size": 52,
+   "color": [
+    238,
+    232,
+    224
+   ],
+   "t": 0.3
+  },
+  {
+   "text": "\"i give the best advice in the group chat and then go home and ignore every single word of it.\"",
+   "font": "sserif",
+   "size": 50,
+   "color": [
+    238,
+    232,
+    224
+   ],
+   "lh": 1.25,
+   "gap": 60,
+   "t": 1.2
+  }
+ ],
+ "music": {
+  "mood": "chill",
+  "key": 2,
+  "seed": 27
+ },
+ "caption": "Do as I say, not as I do. 🖤☕\nTag the friend who gives you advice she never takes 👇\nSend this to your group chat therapist.\n\n#relatable #funnyquotes #bestfriends #girltalk #coffeetime #soselfcoded"
+}

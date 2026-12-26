@@ -1,0 +1,45 @@
+{
+ "slug": "same-day-twice",
+ "format": "highlight",
+ "bg": "paper",
+ "paper": [
+  238,
+  232,
+  224
+ ],
+ "mottle": 0.6,
+ "specks": 0.06,
+ "x": 120,
+ "width": 840,
+ "duration": 8,
+ "highlight_color": [
+  246,
+  196,
+  210
+ ],
+ "blocks": [
+  {
+   "text": "Soft reminder",
+   "font": "garamond",
+   "size": 56,
+   "t": 0.3
+  },
+  {
+   "text": "\"Missing one day is a moment. Missing two days in a row is the start of a new habit you didn't choose.\"",
+   "font": "garamond",
+   "size": 58,
+   "lh": 1.42,
+   "gap": 70,
+   "t": 0.9,
+   "style": "highlight",
+   "t_hl": 1.5,
+   "sweep": 1.7
+  }
+ ],
+ "music": {
+  "mood": "uplifting",
+  "key": -1,
+  "seed": 118
+ },
+ "caption": "Never miss twice. 🖤 (a lesson from Atomic Habits)\nWhat's the one habit you're getting back to this week? 👇\nSave this for the day after you slip.\n\n#atomichabits #discipline #selfgrowth #booklessons #habits #soselfcoded"
+}
