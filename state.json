@@ -333,6 +333,19 @@
    "spec": "specs/2026-12-26_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 2bf68591-915d-4943-aa4a-6f5479e9a0d1, revision 98436c22, uploadId d639904b-992a-4871-9017-eb597ec6eda6). Earlier drafts incl. c698922c, d195b7ad still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "evening",
+   "format": "torn",
+   "mood": "discipline",
+   "music": "film_dark (discipline)",
+   "hook": "future you is begging you to start today.",
+   "line": "future you is begging you to start today.",
+   "file": "reels/2026-12-26_evening_future-you.mp4",
+   "spec": "specs/2026-12-26_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId a09fcea2-80db-4663-989d-1f9d6f94684a, revision 55e12b12, uploadId 455a6969-a4c2-412f-92a7-ce61b1c1aabe). Earlier drafts incl. 2bf68591, c698922c still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
