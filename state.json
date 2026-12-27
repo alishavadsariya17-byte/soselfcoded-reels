@@ -346,6 +346,19 @@
    "spec": "specs/2026-12-26_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId a09fcea2-80db-4663-989d-1f9d6f94684a, revision 55e12b12, uploadId 455a6969-a4c2-412f-92a7-ce61b1c1aabe). Earlier drafts incl. 2bf68591, c698922c still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "midday",
+   "format": "minimal",
+   "mood": "reflective",
+   "music": "ostinato (reflective)",
+   "hook": "To the strong friend:",
+   "line": "To the strong friend: the people who only call when they need something are not your friends. they are your customers.",
+   "file": "reels/2026-12-27_midday_same-energy.mp4",
+   "spec": "specs/2026-12-27_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 67fd9ec4-0b46-4827-8c96-dad8593e4a59, revision ae3398a2, uploadId beda58eb-651f-417a-8cb9-d6f6568ac793). Earlier drafts (a09fcea2, 2bf68591, ...) still awaiting approval too.",
+   "permalink": null
   }
  ],
  "approval_required": false,
