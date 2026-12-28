@@ -372,6 +372,19 @@
    "spec": "specs/2026-12-27_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 1b432b26-97b4-4871-9f0c-3046eec202ca, revision df8dd740, uploadId 2e78f4d0-a135-4771-bf26-0e7011812719).",
    "permalink": null
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "midday",
+   "format": "highlight",
+   "mood": "uplifting",
+   "music": "film_score (uplifting)",
+   "hook": "Soft reminder",
+   "line": "Soft reminder: Skipping one day is just a day. Skipping the next one is you quietly voting for the old you.",
+   "file": "reels/2026-12-28_midday_same-day-twice.mp4",
+   "spec": "specs/2026-12-28_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId c3998f47-d962-47ca-bcdc-63f37b0ad9a8, revision 9e481050, uploadId 336d7646-1393-4bb6-8388-ee014cc5923f).",
+   "permalink": null
   }
  ],
  "approval_required": false,
