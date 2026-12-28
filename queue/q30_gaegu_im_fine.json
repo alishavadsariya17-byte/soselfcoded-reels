@@ -1,0 +1,48 @@
+{
+ "slug": "im-fine-fast",
+ "format": "gaegu",
+ "bg": "paper",
+ "paper": [
+  242,
+  224,
+  222
+ ],
+ "mottle": 0.3,
+ "specks": 0.0,
+ "fiber": 0.5,
+ "x": 150,
+ "width": 800,
+ "duration": 8,
+ "blocks": [
+  {
+   "text": "a quiet confession:",
+   "font": "gaegu",
+   "size": 62,
+   "color": [
+    60,
+    40,
+    40
+   ],
+   "t": 0.3
+  },
+  {
+   "text": "i say \"i'm fine\" so fast now that nobody even waits for the real answer anymore.",
+   "font": "gaegu",
+   "size": 64,
+   "color": [
+    40,
+    36,
+    34
+   ],
+   "lh": 1.35,
+   "gap": 70,
+   "t": 1.2
+  }
+ ],
+ "music": {
+  "mood": "healing",
+  "key": -1,
+  "seed": 203
+ },
+ "caption": "You're allowed to give the real answer. 🖤\nWho's the one person you never have to say \"i'm fine\" to? Tag them 👇\nSend this to someone who always asks twice.\n\n#healing #strongfriend #mentalload #softreminder #selfworth #soselfcoded"
+}

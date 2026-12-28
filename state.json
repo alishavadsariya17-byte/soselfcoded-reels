@@ -359,6 +359,19 @@
    "spec": "specs/2026-12-27_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 67fd9ec4-0b46-4827-8c96-dad8593e4a59, revision ae3398a2, uploadId beda58eb-651f-417a-8cb9-d6f6568ac793). Earlier drafts (a09fcea2, 2bf68591, ...) still awaiting approval too.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "evening",
+   "format": "someone",
+   "mood": "2am",
+   "music": "night_rain (2am)",
+   "hook": "Someone once said",
+   "line": "Someone once said “Your notes app is full of messages you never sent. That's not weakness. That's you choosing your peace over their reply.” and I felt that.",
+   "file": "reels/2026-12-27_evening_unsent-drafts.mp4",
+   "spec": "specs/2026-12-27_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 1b432b26-97b4-4871-9f0c-3046eec202ca, revision df8dd740, uploadId 2e78f4d0-a135-4771-bf26-0e7011812719).",
+   "permalink": null
   }
  ],
  "approval_required": false,

@@ -1,0 +1,50 @@
+{
+ "slug": "permission-mute",
+ "format": "paragraph",
+ "bg": "paper",
+ "paper": [
+  236,
+  230,
+  218
+ ],
+ "mottle": 0.25,
+ "specks": 0.0,
+ "fiber": 0.4,
+ "x": 120,
+ "width": 840,
+ "duration": 8.5,
+ "blocks": [
+  {
+   "text": "Permission to mute the group chat, cancel the plans, and spend Saturday being someone nobody needs anything from.",
+   "font": "tinos",
+   "size": 54,
+   "color": [
+    44,
+    42,
+    40
+   ],
+   "lh": 1.32,
+   "t": 0.3,
+   "fade": 1.2
+  },
+  {
+   "text": "”",
+   "font": "garamond",
+   "size": 150,
+   "align": "center",
+   "color": [
+    34,
+    32,
+    30
+   ],
+   "gap": 180,
+   "t": 1.5
+  }
+ ],
+ "music": {
+  "mood": "soft-life",
+  "key": 1,
+  "seed": 127
+ },
+ "caption": "Unavailable, and at peace with it. 🖤\nWhat does your perfect do-nothing day look like? 👇\nSend this to the friend who needs a Saturday off.\n\n#softlife #protectyourpeace #selfcare #slowliving #boundaries #soselfcoded"
+}

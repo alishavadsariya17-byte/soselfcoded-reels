@@ -1,0 +1,33 @@
+{
+ "slug": "text-me-home",
+ "format": "torn",
+ "bg": "torn",
+ "x": 250,
+ "width": 540,
+ "y_offset": -20,
+ "duration": 8,
+ "blocks": [
+  {
+   "text": "keep the friends who say \"text me when you get home.\"",
+   "font": "reenie",
+   "size": 108,
+   "color": [
+    30,
+    48,
+    168
+   ],
+   "lh": 1.12,
+   "t": 0.4,
+   "style": "write",
+   "cps": 14,
+   "underline_last": true,
+   "space": 1.5
+  }
+ ],
+ "music": {
+  "mood": "friendship",
+  "key": -2,
+  "seed": 58
+ },
+ "caption": "The ones who check you made it home. 🖤\nTag the friend who always asks you to text them 👇\nSend this to her tonight.\n\n#friendship #bestfriends #girlfriends #lovelanguage #keepthem #soselfcoded"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "old-version",
+ "format": "dark-serif",
+ "bg": "solid",
+ "paper": [
+  40,
+  28,
+  22
+ ],
+ "x": 120,
+ "width": 840,
+ "y_offset": 40,
+ "duration": 8,
+ "blocks": [
+  {
+   "text": "You don't owe anyone the old version of you just because they liked her better.",
+   "font": "garamond",
+   "size": 64,
+   "color": [
+    238,
+    228,
+    218
+   ],
+   "lh": 1.3,
+   "t": 0.3
+  },
+  {
+   "text": "she was tired.",
+   "font": "garamond_i",
+   "size": 64,
+   "color": [
+    214,
+    176,
+    140
+   ],
+   "gap": 60,
+   "t": 2.2
+  }
+ ],
+ "music": {
+  "mood": "bold",
+  "key": 2,
+  "seed": 311
+ },
+ "caption": "She grew up. They'll adjust or they won't. 🖤\nWhat's one thing the new you doesn't tolerate anymore? 👇\nSave this for the next time someone says \"you've changed.\"\n\n#glowup #selfworth #boundaries #healingera #growth #soselfcoded"
+}
