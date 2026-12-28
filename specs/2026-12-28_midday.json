@@ -25,7 +25,7 @@
    "t": 0.3
   },
   {
-   "text": "\"Missing one day is a moment. Missing two days in a row is the start of a new habit you didn't choose.\"",
+   "text": "Skipping one day is just a day. Skipping the next one is you quietly voting for the old you.",
    "font": "garamond",
    "size": 58,
    "lh": 1.42,
@@ -38,8 +38,8 @@
  ],
  "music": {
   "mood": "uplifting",
-  "key": -1,
-  "seed": 118
+  "key": 2,
+  "seed": 1228
  },
  "caption": "Never miss twice. 🖤 (a lesson from Atomic Habits)\nWhat's the one habit you're getting back to this week? 👇\nSave this for the day after you slip.\n\n#atomichabits #discipline #selfgrowth #booklessons #habits #soselfcoded"
 }
