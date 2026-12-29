@@ -385,6 +385,19 @@
    "spec": "specs/2026-12-28_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId c3998f47-d962-47ca-bcdc-63f37b0ad9a8, revision 9e481050, uploadId 336d7646-1393-4bb6-8388-ee014cc5923f).",
    "permalink": null
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "evening",
+   "format": "gaegu",
+   "mood": "healing",
+   "music": "film_tender (healing)",
+   "hook": "a quiet confession:",
+   "line": "a quiet confession: i say \"i'm fine\" so fast now that nobody even waits for the real answer anymore.",
+   "file": "reels/2026-12-28_evening_im-fine-fast.mp4",
+   "spec": "specs/2026-12-28_evening.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 426b362b-e161-440d-a942-acabc263e4c0, revision b4fbc84b, uploadId 6e1dd0f0-c3cf-41bb-9278-86864f5bf9c9).",
+   "permalink": null
   }
  ],
  "approval_required": false,
