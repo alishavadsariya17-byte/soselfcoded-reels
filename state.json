@@ -398,6 +398,19 @@
    "spec": "specs/2026-12-28_evening.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 426b362b-e161-440d-a942-acabc263e4c0, revision b4fbc84b, uploadId 6e1dd0f0-c3cf-41bb-9278-86864f5bf9c9).",
    "permalink": null
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "midday",
+   "format": "coffee",
+   "mood": "chill",
+   "music": "lofi (chill)",
+   "hook": "a funny truth:",
+   "line": "a funny truth: \"i give the best advice in the group chat and then go home and ignore every single word of it.\"",
+   "file": "reels/2026-12-29_midday_group-chat-ceo.mp4",
+   "spec": "specs/2026-12-29_midday.json",
+   "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 060661d6-9142-4aaf-97d5-3f1108e0902f, revision f3ff9d7d, uploadId 27179c0f-301c-48b3-8c83-7fb448d7a004).",
+   "permalink": null
   }
  ],
  "approval_required": false,
