@@ -424,6 +424,19 @@
    "spec": "specs/2026-12-29_evening.json",
    "status": "NOT published: vidIQ refused the Instagram destination (accountUnavailable: the Instagram account is not connected and must be reconnected in vidIQ). Draft postId a5e881ce-25ea-4a7c-bcbc-76c3c82d77d3, uploadId 45ea8a4f-57d7-4cfe-a5f4-17fba64374e2.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "midday",
+   "format": "dark-serif",
+   "mood": "proud",
+   "music": "film_score (proud)",
+   "hook": "You don't owe anyone the old version of you",
+   "line": "You don't owe anyone the old version of you just because they liked her better. / she was tired.",
+   "file": "reels/2026-12-30_midday_old-version.mp4",
+   "spec": "specs/2026-12-30_midday.json",
+   "status": "NOT published: no Instagram account connected in vidIQ (social_account_list empty). Uploaded to vidIQ library, uploadId 006cd669-994d-4d45-bb02-eac703ef6607.",
+   "permalink": null
   }
  ],
  "approval_required": false,
