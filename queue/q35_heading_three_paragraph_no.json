@@ -1,0 +1,37 @@
+{
+ "slug": "three-paragraph-no",
+ "format": "heading",
+ "bg": "paper",
+ "paper": [
+  232,
+  226,
+  236
+ ],
+ "mottle": 0.5,
+ "specks": 0.04,
+ "x": 110,
+ "width": 860,
+ "y_offset": 160,
+ "duration": 7,
+ "blocks": [
+  {
+   "text": "To the girl who over-explains",
+   "font": "garamond_i",
+   "size": 76,
+   "t": 0.3
+  },
+  {
+   "text": "you can say no without attaching a three-paragraph apology and a list of reasons.",
+   "font": "garamond",
+   "size": 52,
+   "gap": 40,
+   "t": 1.2
+  }
+ ],
+ "music": {
+  "mood": "confident",
+  "key": 3,
+  "seed": 3502
+ },
+ "caption": "Short answers are allowed. 🖤\nWhat's the hardest thing for you to say no to? 👇\nSend this to the friend who apologises for everything.\n\n#boundaries #peoplepleaser #sayno #selfrespect #confidence #soselfcoded"
+}

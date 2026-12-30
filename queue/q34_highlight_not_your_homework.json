@@ -1,0 +1,45 @@
+{
+ "slug": "not-your-homework",
+ "format": "highlight",
+ "bg": "paper",
+ "paper": [
+  240,
+  236,
+  226
+ ],
+ "mottle": 0.5,
+ "specks": 0.05,
+ "x": 120,
+ "width": 840,
+ "duration": 8,
+ "highlight_color": [
+  190,
+  232,
+  206
+ ],
+ "blocks": [
+  {
+   "text": "a lesson that stuck with me:",
+   "font": "garamond",
+   "size": 54,
+   "t": 0.3
+  },
+  {
+   "text": "What people think of you is their homework, not yours. Stop staying up late finishing assignments nobody gave you.",
+   "font": "garamond",
+   "size": 56,
+   "lh": 1.42,
+   "gap": 70,
+   "t": 0.9,
+   "style": "highlight",
+   "t_hl": 1.5,
+   "sweep": 1.7
+  }
+ ],
+ "music": {
+  "mood": "hopeful",
+  "key": -1,
+  "seed": 3401
+ },
+ "caption": "Hand it back. 🖤 (a lesson from The Courage to Be Disliked)\nWhose opinion have you been carrying that was never yours to hold? 👇\nSave this for the next time you overthink a reaction.\n\n#couragetobedisliked #booklessons #overthinking #selfworth #peopleplease #soselfcoded"
+}

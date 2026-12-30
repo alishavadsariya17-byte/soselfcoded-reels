@@ -1,0 +1,46 @@
+{
+ "slug": "closure-reread",
+ "format": "someone",
+ "bg": "paper",
+ "paper": [
+  226,
+  222,
+  218
+ ],
+ "mottle": 0.3,
+ "specks": 0.05,
+ "fiber": 1.6,
+ "x": 95,
+ "width": 880,
+ "y_offset": 120,
+ "duration": 8,
+ "blocks": [
+  {
+   "text": "Someone once said",
+   "font": "garamond",
+   "size": 56,
+   "t": 0.3
+  },
+  {
+   "text": "“Closure isn't a conversation they owe you. It's the night you finally stop rereading the old messages.”",
+   "font": "garamond",
+   "size": 56,
+   "lh": 1.55,
+   "gap": 75,
+   "t": 1.1
+  },
+  {
+   "text": "and I felt that.",
+   "font": "garamond",
+   "size": 56,
+   "gap": 75,
+   "t": 3.6
+  }
+ ],
+ "music": {
+  "mood": "letting-go",
+  "key": -3,
+  "seed": 3603
+ },
+ "caption": "You can close it yourself. 🖤\nHave you ever stopped waiting for an apology that never came? 👇\nSave this for the night you open that chat again.\n\n#closure #lettinggo #healing #movingon #heartbreak #soselfcoded"
+}

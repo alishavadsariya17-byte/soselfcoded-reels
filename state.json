@@ -411,6 +411,19 @@
    "spec": "specs/2026-12-29_midday.json",
    "status": "NOT published: vidIQ publishes only after the owner approves the draft; draft created (postId 060661d6-9142-4aaf-97d5-3f1108e0902f, revision f3ff9d7d, uploadId 27179c0f-301c-48b3-8c83-7fb448d7a004).",
    "permalink": null
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "evening",
+   "format": "redcaps",
+   "mood": "bold",
+   "music": "film_bold (bold)",
+   "hook": "you can't keep picking them over yourself",
+   "line": "you can't keep picking them over yourself and wonder why you feel so far away from you",
+   "file": "reels/2026-12-29_evening_choose-yourself-loudly.mp4",
+   "spec": "specs/2026-12-29_evening.json",
+   "status": "NOT published: vidIQ refused the Instagram destination (accountUnavailable: the Instagram account is not connected and must be reconnected in vidIQ). Draft postId a5e881ce-25ea-4a7c-bcbc-76c3c82d77d3, uploadId 45ea8a4f-57d7-4cfe-a5f4-17fba64374e2.",
+   "permalink": null
   }
  ],
  "approval_required": false,

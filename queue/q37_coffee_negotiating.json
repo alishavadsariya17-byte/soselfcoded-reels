@@ -1,0 +1,38 @@
+{
+ "slug": "stop-negotiating",
+ "format": "coffee",
+ "bg": "coffee",
+ "duration": 7,
+ "blocks": [
+  {
+   "text": "read this before your day starts:",
+   "font": "sserif",
+   "size": 50,
+   "color": [
+    238,
+    232,
+    224
+   ],
+   "t": 0.3
+  },
+  {
+   "text": "you don't need more motivation. you need to stop negotiating with the version of you that wants to stay in bed.",
+   "font": "sserif",
+   "size": 50,
+   "color": [
+    238,
+    232,
+    224
+   ],
+   "lh": 1.25,
+   "gap": 60,
+   "t": 1.2
+  }
+ ],
+ "music": {
+  "mood": "discipline",
+  "key": 0,
+  "seed": 3704
+ },
+ "caption": "Get up before she argues. 🖤\nWhat time are you waking up tomorrow? 👇\nSave this for 6am you.\n\n#discipline #morningroutine #thatgirl #selfimprovement #motivation #soselfcoded"
+}
