@@ -450,6 +450,19 @@
    "spec": "specs/2026-12-30_evening.json",
    "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId adeb3340-cd7d-4f76-855a-bec9b4b539c1.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "midday",
+   "format": "paragraph",
+   "mood": "soft-life",
+   "music": "rnb_soul (soft-life)",
+   "hook": "Permission to mute the group chat,",
+   "line": "Permission to mute the group chat, cancel the plans, and spend Saturday being someone nobody needs anything from.",
+   "file": "reels/2026-12-31_midday_permission-mute.mp4",
+   "spec": "specs/2026-12-31_midday.json",
+   "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId 50883504-6906-4c31-81bc-569f73bbadf3.",
+   "permalink": null
   }
  ],
  "approval_required": false,

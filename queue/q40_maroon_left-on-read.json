@@ -1,0 +1,50 @@
+{
+ "slug": "left-on-read",
+ "format": "maroon",
+ "bg": "solid",
+ "paper": [
+  62,
+  40,
+  34
+ ],
+ "x": 110,
+ "width": 460,
+ "duration": 7,
+ "blocks": [
+  {
+   "text": "me: i need to reply to everyone. also me: opens the message, reads it, closes the app, takes a nap.",
+   "font": "indie",
+   "size": 54,
+   "upper": true,
+   "color": [
+    244,
+    236,
+    228
+   ],
+   "lh": 1.32,
+   "t": 0.3,
+   "style": "write",
+   "cps": 22,
+   "space": 1.3
+  },
+  {
+   "text": "so.self.coded",
+   "font": "corm_i",
+   "size": 40,
+   "align": "center",
+   "color": [
+    214,
+    170,
+    120
+   ],
+   "gap": 520,
+   "t": 1.0
+  }
+ ],
+ "music": {
+  "mood": "funny",
+  "key": -1,
+  "seed": 61
+ },
+ "caption": "Read at 2:14pm. Replying sometime in spring. 🖤😅\nTag the friend who leaves you on read with love 👇\nSend this to your group chat as your official apology.\n\n#relatable #funnyquotes #introvertproblems #leftonread #girlsbelike #soselfcoded"
+}

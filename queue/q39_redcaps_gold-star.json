@@ -1,0 +1,48 @@
+{
+ "slug": "gold-star",
+ "format": "redcaps",
+ "bg": "paper",
+ "paper": [
+  241,
+  236,
+  229
+ ],
+ "mottle": 0.3,
+ "specks": 0.9,
+ "speck_color": [
+  150,
+  60,
+  60
+ ],
+ "align": "center",
+ "x": 0,
+ "width": 500,
+ "y_offset": 60,
+ "duration": 7.5,
+ "blocks": [
+  {
+   "text": "stop waiting for a gold star for being the bigger person",
+   "font": "indie",
+   "size": 62,
+   "upper": true,
+   "color": [
+    138,
+    24,
+    30
+   ],
+   "lh": 1.32,
+   "rotate": -6,
+   "t": 0.4,
+   "style": "write",
+   "cps": 18,
+   "heart": true,
+   "space": 1.4
+  }
+ ],
+ "music": {
+  "mood": "empowering",
+  "key": 2,
+  "seed": 919
+ },
+ "caption": "Nobody's handing out prizes for swallowing it. 🖤\nWhen was the last time you were the bigger person and regretted it? 👇\nSave this for the next time you're about to over-forgive.\n\n#selfrespect #boundaries #knowyourworth #handwritten #mindset #soselfcoded"
+}
