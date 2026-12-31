@@ -437,6 +437,19 @@
    "spec": "specs/2026-12-30_midday.json",
    "status": "NOT published: no Instagram account connected in vidIQ (social_account_list empty). Uploaded to vidIQ library, uploadId 006cd669-994d-4d45-bb02-eac703ef6607.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "evening",
+   "format": "someone",
+   "mood": "letting-go",
+   "music": "heartbreak (letting-go)",
+   "hook": "Someone once said",
+   "line": "Someone once said / “Closure isn’t a conversation they owe you. It’s the night you finally stop rereading the old messages.” / and I felt that.",
+   "file": "reels/2026-12-30_evening_closure-reread.mp4",
+   "spec": "specs/2026-12-30_evening.json",
+   "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId adeb3340-cd7d-4f76-855a-bec9b4b539c1.",
+   "permalink": null
   }
  ],
  "approval_required": false,
