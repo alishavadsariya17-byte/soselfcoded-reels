@@ -463,6 +463,19 @@
    "spec": "specs/2026-12-31_midday.json",
    "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId 50883504-6906-4c31-81bc-569f73bbadf3.",
    "permalink": null
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "evening",
+   "format": "torn",
+   "mood": "friendship",
+   "music": "acoustic_pop (friendship)",
+   "hook": "keep the friends who say \"text me when you get home.\"",
+   "line": "keep the friends who say \"text me when you get home.\"",
+   "file": "reels/2026-12-31_evening_text-me-home.mp4",
+   "spec": "specs/2026-12-31_evening.json",
+   "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId ec0c7a7b-9f94-4839-86b5-cb7d89716ff6.",
+   "permalink": null
   }
  ],
  "approval_required": false,
