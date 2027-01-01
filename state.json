@@ -476,6 +476,19 @@
    "spec": "specs/2026-12-31_evening.json",
    "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId ec0c7a7b-9f94-4839-86b5-cb7d89716ff6.",
    "permalink": null
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "midday",
+   "format": "highlight",
+   "mood": "hopeful",
+   "music": "film_score (hopeful)",
+   "hook": "a lesson that stuck with me:",
+   "line": "What people think of you is their homework, not yours. Stop staying up late finishing assignments nobody gave you.",
+   "file": "reels/2027-01-01_midday_not-your-homework.mp4",
+   "spec": "specs/2027-01-01_midday.json",
+   "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId a8cf0569-d59c-4200-a7e4-761a53252422.",
+   "permalink": null
   }
  ],
  "approval_required": false,
