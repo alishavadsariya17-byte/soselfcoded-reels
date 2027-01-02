@@ -489,6 +489,19 @@
    "spec": "specs/2027-01-01_midday.json",
    "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId a8cf0569-d59c-4200-a7e4-761a53252422.",
    "permalink": null
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "evening",
+   "format": "gaegu",
+   "mood": "healing",
+   "music": "film_tender (healing)",
+   "hook": "Soft reminder",
+   "line": "you don't need a brand new you this year. the one who survived last year deserves a little more credit.",
+   "file": "reels/2027-01-01_evening_survived-last-year.mp4",
+   "spec": "specs/2027-01-01_evening.json",
+   "status": "NOT published: no Instagram account connected in vidIQ (social_account_list for INSTAGRAM empty). Uploaded to vidIQ library, uploadId 057058cf-3523-4a8c-a62b-833fb5f3204d.",
+   "permalink": null
   }
  ],
  "approval_required": false,
